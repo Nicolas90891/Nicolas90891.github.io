@@ -173,3 +173,20 @@ html[lang=fr] .prose h2.sentence-question{font-size:25px;}
 .breadcrumb-separator{display:inline-block;flex:none;color:#6b7c88;font-weight:400;line-height:1.5}
 .legacy-breadcrumb{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px}
 .article-trail{gap:8px 10px}
+
+/* Reading-size and contents-spacing correction across the four languages. */
+html .index-main .intro p{font-size:18px;line-height:1.75}
+.search input{font-size:17px}
+.empty{font-size:17px;line-height:1.7}
+.article-page header.masthead .portfolio-link{font-size:16px}
+.legacy-breadcrumb,.article-trail,.article-meta{font-size:16px;line-height:1.7}
+html[lang=ar] .index-main .intro p{font-size:21px;line-height:1.85}
+html[lang=ar] .search input,html[lang=ar] .empty{font-size:19px}
+html[lang=ar] .legacy-breadcrumb,html[lang=ar] .article-trail,html[lang=ar] .article-meta{font-size:18px}
+html[lang=ar] .footer,html[lang=ar] .footer-author,html[lang=ar] .footer-rights,html[lang=ar] .publication-top-label{font-size:16px;line-height:1.8}
+@media(max-width:700px){
+html .index-main .intro p{font-size:17px;line-height:1.75}
+.article-page header.masthead .portfolio-link{font-size:15px}
+html[lang=ar] .index-main .intro p{font-size:20px}
+html[lang=ar] .footer,html[lang=ar] .footer-author,html[lang=ar] .footer-rights{font-size:16px}
+}
