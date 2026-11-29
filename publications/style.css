@@ -1,3 +1,4 @@
+
 :root{--ink:#183f56;--text:#293e4e;--muted:#425b6d;--blue:#25546f;--line:#d5e0e8;--wash:#edf3f8;--paper:#fff;--back:#f6f8fb}
 *{box-sizing:border-box}html{scroll-padding-top:24px}body{margin:0;background:var(--back);color:var(--text);font-family:Arial,'Hiragino Kaku Gothic ProN',Meiryo,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--blue);text-decoration:none}a:hover{color:var(--ink)}a:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:5px}img{display:block;max-width:100%}h1,h2,h3,p{margin-top:0}h1,h2,h3{color:var(--ink);font-weight:500;overflow-wrap:normal;word-break:normal}h1,h2{ text-wrap:balance}p{line-height:1.75}svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}[hidden]{display:none!important}
@@ -160,3 +161,6 @@ html[lang=fr] .prose h2.sentence-question{font-size:25px;}
 .footer-identity{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;min-width:0;}
 .footer-author{font-weight:500;color:var(--ink);}
 .footer-rights{color:var(--muted);}
+
+/* Consistent section boundaries and accurate anchor landings. */
+html{scroll-padding-top:16px}.index-page .index-main .collection{scroll-margin-top:-32px;padding-top:32px}.index-page .index-main .collection+.collection{margin-top:48px;padding-top:32px;border-top:1px solid #cbd8e1}.index-page .index-main .collection-head{margin-bottom:24px}@media(max-width:700px){html{scroll-behavior:auto}.index-page .index-main .collection{scroll-margin-top:-28px;padding-top:28px}.index-page .index-main .collection+.collection{margin-top:36px;padding-top:28px}.index-page .index-main .collection-head{margin-bottom:22px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
