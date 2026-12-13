@@ -2,7 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://nicolasfurukawa.com/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <image:image><image:loc>https://nicolasfurukawa.com/nicolas-furukawa-portrait.webp</image:loc></image:image>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nicolasfurukawa.com/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://nicolasfurukawa.com/ja.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://nicolasfurukawa.com/fr.html" />
@@ -98,7 +99,8 @@
   </url>
   <url>
     <loc>https://nicolasfurukawa.com/ja.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <image:image><image:loc>https://nicolasfurukawa.com/nicolas-furukawa-portrait.webp</image:loc></image:image>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nicolasfurukawa.com/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://nicolasfurukawa.com/ja.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://nicolasfurukawa.com/fr.html" />
@@ -194,7 +196,8 @@
   </url>
   <url>
     <loc>https://nicolasfurukawa.com/fr.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <image:image><image:loc>https://nicolasfurukawa.com/nicolas-furukawa-portrait.webp</image:loc></image:image>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nicolasfurukawa.com/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://nicolasfurukawa.com/ja.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://nicolasfurukawa.com/fr.html" />
@@ -290,7 +293,8 @@
   </url>
   <url>
     <loc>https://nicolasfurukawa.com/ar.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <image:image><image:loc>https://nicolasfurukawa.com/nicolas-furukawa-portrait.webp</image:loc></image:image>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://nicolasfurukawa.com/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://nicolasfurukawa.com/ja.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://nicolasfurukawa.com/fr.html" />
@@ -386,7 +390,7 @@
   </url>
   <url>
     <loc>https://nicolasfurukawa.com/publications/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://nicolasfurukawa.com/publications/en.html</loc>
@@ -394,7 +398,7 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://nicolasfurukawa.com/publications/ja.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://nicolasfurukawa.com/publications/fr.html" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://nicolasfurukawa.com/publications/ar.html" />
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nicolasfurukawa.com/publications/" />
   </url>
   <url>
@@ -446,7 +450,7 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://nicolasfurukawa.com/publications/ja.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://nicolasfurukawa.com/publications/fr.html" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://nicolasfurukawa.com/publications/ar.html" />
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nicolasfurukawa.com/publications/" />
   </url>
   <url>
@@ -498,7 +502,7 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://nicolasfurukawa.com/publications/ja.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://nicolasfurukawa.com/publications/fr.html" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://nicolasfurukawa.com/publications/ar.html" />
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nicolasfurukawa.com/publications/" />
   </url>
   <url>
@@ -550,7 +554,7 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://nicolasfurukawa.com/publications/ja.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://nicolasfurukawa.com/publications/fr.html" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://nicolasfurukawa.com/publications/ar.html" />
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nicolasfurukawa.com/publications/" />
   </url>
   <url>
