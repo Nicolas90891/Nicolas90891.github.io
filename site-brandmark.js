@@ -31,6 +31,16 @@
   const portrait = brand && brand.querySelector('.author-portrait');
   if (brand && portrait) {
     replacePortrait(portrait, 72, 48, 'author-signature');
+  } else if (brand && location.pathname.startsWith('/publications/')) {
+    const mark = makeMark();
+    mark.className = 'author-signature';
+    mark.width = 62;
+    mark.height = 43;
+    mark.style.cssText = 'width:62px;height:43px;object-fit:contain;display:block;margin:0;flex:0 0 auto';
+    brand.querySelector('.brand-sub')?.remove();
+    brand.prepend(mark);
+  }
+  if (brand && brand.tagName === 'A') {
     const staticBrand = document.createElement('div');
     staticBrand.className = brand.className;
     staticBrand.replaceChildren(...brand.childNodes);
